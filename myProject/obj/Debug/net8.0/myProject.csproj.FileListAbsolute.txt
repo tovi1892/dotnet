@@ -1,0 +1,7 @@
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.csproj.AssemblyReference.cache
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.GeneratedMSBuildEditorConfig.editorconfig
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.AssemblyInfoInputs.cache
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.AssemblyInfo.cs
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.csproj.CoreCompileInputs.cache
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.MvcApplicationPartsAssemblyInfo.cs
+Z:\יד תשפו\וסרמן רות\זילברברג .net\myProject\obj\Debug\net8.0\myProject.MvcApplicationPartsAssemblyInfo.cache

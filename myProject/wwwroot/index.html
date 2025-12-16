@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>TenBis 👍😊😁</title>
+    <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body>
+    <h1>TenBis 👍😊😁</h1>
+    <h3>Add</h3>
+    <form action="javascript:void(0);" method="POST" onsubmit="addItem()">
+        <input type="text" id="add-name" placeholder="New item" required>
+        <input type="checkbox" id="add-isMilky"> Is milky
+        <input type="submit" value="Add">
+    </form>
+
+    <div id="editForm" style="display:none;">
+        <h3>Edit</h3>
+        <form action="javascript:void(0);" onsubmit="updateItem()">
+            <input type="hidden" id="edit-id">
+            <input type="checkbox" id="edit-isMilky">
+            <input type="text" id="edit-name" required>
+            <input type="submit" value="Save">
+            <a onclick="closeInput()" aria-label="Close">&#10006;</a>
+        </form>
+    </div>
+
+    <p id="counter"></p>
+
+    <table>
+        <tr style="text-align: center">
+            <th style="text-align: center">Is milky?</th>
+            <th style="text-align: center">Name</th>
+
+        </tr>
+        <tbody id="products"></tbody>
+    </table>
+    <a href="html/user.html">Transition to users</a>
+    <script src="js/site.js" asp-append-version="true"></script>
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function() {
+            getItems();
+        });
+    </script>
+</body>
+
+</html>
